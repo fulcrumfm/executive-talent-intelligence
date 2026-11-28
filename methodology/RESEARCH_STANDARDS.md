@@ -30,5 +30,11 @@ No invented applicant tracking algorithms, automated rejection rates, résumé m
 ## Original experiment
 Record denominator as **verified completed applications**, not clicked or requested submissions. Track role fit, résumé variant, channel, posting date, follow-up, response, first interview, and missing status. Avoid causal conclusions from small or nonrandom samples. Report failures and unknowns explicitly.
 
+## Multi-model analytical review
+
+Where appropriate, use ChatGPT, Claude and Gemini to generate alternative interpretations and challenge evidence. Obtain independent responses before exposing reviewers to prior reasoning when testing anchoring. Rotate roles, document exact verified model identifiers, inputs, dates, settings and context exposure. Evaluate against original sources or predetermined synthetic ground truth, not model consensus. Record disagreements, unsupported claims, limitations and resource costs. Never submit confidential records to models without authorization.
+
+The related [AE-002 research protocol](https://github.com/fulcrumfm/ai-evaluation-and-safety-portfolio/blob/main/experiments/AE-002-cross-model-verification.md) is proposed, not executed. This addition does not change the existing source inclusion window or imply completed talent research.
+
 ## Public release
 Publish only accepted, sourced, disclosure-cleared research. A public report may omit private working data and should identify that limitation without exposing private records.

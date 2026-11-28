@@ -56,6 +56,12 @@ The primary outcome of the personal case study is **qualified first interviews p
 ## AI and transparency
 AI tools may assist with collection, organization, drafting, and analytical quality checks. The author is responsible for approving interpretation and publication. Sources and visualization data will be documented. This is an independent, personally motivated inquiry; it is not a university-sponsored study or an endorsement by cited organizations.
 
+## Multi-model research and related portfolio
+
+The author's applied research uses OpenAI ChatGPT, Anthropic Claude (including the Opus family), and Google Gemini to explore alternative interpretations, challenge assumptions and review evidence. Model agreement is not independent factual verification. Claims about recruiting systems must remain grounded in original sources and documented observations.
+
+This project is a domain-specific research application within the broader [AI Evaluation & Safety Portfolio](https://github.com/fulcrumfm/ai-evaluation-and-safety-portfolio). Its [comparative model evaluation protocol](https://github.com/fulcrumfm/ai-evaluation-and-safety-portfolio/blob/main/experiments/AE-002-cross-model-verification.md) proposes testing whether structured cross-model review improves error detection. Results are pending; no model superiority or recruiting outcome is claimed. Only synthetic or disclosure-cleared examples may be used for public model evaluations.
+
 ## Current status
 As of November 3, 2026, this repository establishes the public project framework. Individual research reports, article manuscripts, charts, and experiment results will be published only after evidence and disclosure review.
 

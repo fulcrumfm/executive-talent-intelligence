@@ -42,6 +42,10 @@ flowchart TD
 - [Decision and approach history](history/APPROACHES.md)
 - [Publication and disclosure policy](governance/PUBLICATION_POLICY.md)
 
+## Beyond the résumé
+
+[Recovering the evidence behind professional experience](research/PROFESSIONAL_EVIDENCE.md) describes the author's experience of Claude challenging résumé wording and implied claims, and proposes an evidence-recovery workflow that distinguishes overstatement from omitted context. This is an author-reported reflection, not a completed experiment.
+
 ## Research program
 | Phase | Research topic |
 | --- | --- |

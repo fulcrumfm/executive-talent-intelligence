@@ -66,6 +66,10 @@ This project is a domain-specific research application within the broader [AI Ev
 
 This archive documents the evolution of questions, evidence, competing interpretations, tests and design decisions, including unresolved and inconclusive investigations. The complementary [AI research journey](https://github.com/fulcrumfm/ai-evaluation-and-safety-portfolio/blob/main/RESEARCH_JOURNEY.md) connects information integrity and talent research to broader questions about model reliability and verification. Planned studies remain explicitly pending until evidence supports conclusions.
 
+## From evidence to organizational learning
+
+This domain-specific project helps frame a broader question: can AI-assisted research preserve the meaning of empirical evidence and support practical human decisions? The companion portfolio now follows that question through [local and cloud models](https://github.com/fulcrumfm/ai-evaluation-and-safety-portfolio/blob/main/LOCAL_AND_CLOUD_AI_RESEARCH.md), [governed agent collaboration](https://github.com/fulcrumfm/ai-evaluation-and-safety-portfolio/blob/main/GOVERNED_AI_WORKFORCE.md), and [knowledge-grounded organizational learning](https://github.com/fulcrumfm/ai-evaluation-and-safety-portfolio/blob/main/KNOWLEDGE_GROUNDED_INTELLIGENCE.md). These are ongoing research directions, not validated hiring interventions or completed agent deployments. The original research reference date and evidence standards remain unchanged.
+
 ## Current status
 As of November 3, 2026, this repository establishes the public project framework. Individual research reports, article manuscripts, charts, and experiment results will be published only after evidence and disclosure review.
 

@@ -15,4 +15,6 @@
 | 10 Execution | What was implemented, validated and tested? | Verifiable non-sensitive methodology |
 | 11+ Results | What changed and what remains unknown? | Completed observation window and validated metrics |
 
+Topic 06 companion: [Beyond the résumé — professional evidence](PROFESSIONAL_EVIDENCE.md). Author-reported experience and proposed method; controlled evaluation pending.
+
 Use [research standards](../methodology/RESEARCH_STANDARDS.md) for claims and publication gates.

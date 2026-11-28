@@ -38,3 +38,19 @@ The related [AE-002 research protocol](https://github.com/fulcrumfm/ai-evaluatio
 
 ## Public release
 Publish only accepted, sourced, disclosure-cleared research. A public report may omit private working data and should identify that limitation without exposing private records.
+
+## Visual research workflow
+
+```mermaid
+flowchart TD
+ A["Original source and collection period"] --> B["Classify evidence and limitations"]
+ B --> C["Compare interpretations"]
+ C --> D{"Claim supported by evidence?"}
+ D -->|No or uncertain| E["Label hypothesis or unverified claim"]
+ D -->|Yes| F["Bound claim to source and context"]
+ E --> G["Author review before publication"]
+ F --> G
+```
+
+*Conceptual editorial workflow; model agreement is not factual verification.*
+

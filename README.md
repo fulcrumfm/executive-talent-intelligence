@@ -12,6 +12,21 @@ This public research project examines hiring economics, recruiter decisions, app
 
 The goal is to demonstrate a rigorous approach to problem-solving: frame a question, gather recent evidence, challenge assumptions, develop an intervention, implement it, and disclose what happened—including disappointing or inconclusive results.
 
+## Visual research workflow
+
+```mermaid
+flowchart TD
+ A["Question: how enterprises identify talent"] --> B["Collect primary sources and empirical research"]
+ B --> C["Examine hiring systems and human decisions"]
+ C --> D["Challenge interpretations across AI models"]
+ D --> E["Design evidence-based career intervention"]
+ E --> F["Measure verified application outcomes"]
+ F --> G["Report findings and limitations"]
+ G --> B
+```
+
+*Proposed research cycle; interventions and outcomes remain pending.*
+
 ## Readers
 - **Enterprise leaders, HR executives, talent acquisition teams, and executive recruiters:** Research on hiring efficiency, organizational needs, talent assessment, and technology.
 - **Professionals and job seekers:** Accessible, compassionate explanations of recruiting systems and practical, evidence-grounded career strategy, including professionals in mid- and later-career transitions.

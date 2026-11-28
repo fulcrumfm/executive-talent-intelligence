@@ -62,6 +62,10 @@ The author's applied research uses OpenAI ChatGPT, Anthropic Claude (including t
 
 This project is a domain-specific research application within the broader [AI Evaluation & Safety Portfolio](https://github.com/fulcrumfm/ai-evaluation-and-safety-portfolio). Its [comparative model evaluation protocol](https://github.com/fulcrumfm/ai-evaluation-and-safety-portfolio/blob/main/experiments/AE-002-cross-model-verification.md) proposes testing whether structured cross-model review improves error detection. Results are pending; no model superiority or recruiting outcome is claimed. Only synthetic or disclosure-cleared examples may be used for public model evaluations.
 
+## Journey of discovery
+
+This archive documents the evolution of questions, evidence, competing interpretations, tests and design decisions, including unresolved and inconclusive investigations. The complementary [AI research journey](https://github.com/fulcrumfm/ai-evaluation-and-safety-portfolio/blob/main/RESEARCH_JOURNEY.md) connects information integrity and talent research to broader questions about model reliability and verification. Planned studies remain explicitly pending until evidence supports conclusions.
+
 ## Current status
 As of November 3, 2026, this repository establishes the public project framework. Individual research reports, article manuscripts, charts, and experiment results will be published only after evidence and disclosure review.
 
